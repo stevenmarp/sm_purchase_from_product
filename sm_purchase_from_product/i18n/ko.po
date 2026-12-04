@@ -1,0 +1,117 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0+e-20250424\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-04 01:05+0000\n"
+"PO-Revision-Date: 2026-12-04 01:05+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ko\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: \n"
+
+#. module: sm_purchase_from_product
+#: model_terms:ir.ui.view,arch_db:sm_purchase_from_product.view_product_purchase_form
+msgid "Cancel"
+msgstr "취소"
+
+#. module: sm_purchase_from_product
+#: model:ir.model.fields,field_description:sm_purchase_from_product.field_sm_product_purchase__company_id
+msgid "Company"
+msgstr "회사"
+
+#. module: sm_purchase_from_product
+#: model:ir.actions.act_window,name:sm_purchase_from_product.action_product_purchase
+#: model_terms:ir.ui.view,arch_db:sm_purchase_from_product.view_product_purchase_form
+msgid "Create Purchase Order"
+msgstr "구매 주문 생성"
+
+#. module: sm_purchase_from_product
+#: model:ir.model,name:sm_purchase_from_product.model_sm_product_purchase
+msgid "Create Purchase Order from Products"
+msgstr "제품에서 구매 주문 생성"
+
+#. module: sm_purchase_from_product
+#: model:ir.model.fields,field_description:sm_purchase_from_product.field_sm_product_purchase__purchase_id
+msgid "Created Purchase Order"
+msgstr "구매 주문이 생성되었습니다."
+
+#. module: sm_purchase_from_product
+#: model:ir.model.fields,field_description:sm_purchase_from_product.field_sm_product_purchase__create_uid
+msgid "Created by"
+msgstr "작성자"
+
+#. module: sm_purchase_from_product
+#: model:ir.model.fields,field_description:sm_purchase_from_product.field_sm_product_purchase__create_date
+msgid "Created on"
+msgstr "작성일자"
+
+#. module: sm_purchase_from_product
+#: model:ir.model.fields,field_description:sm_purchase_from_product.field_sm_product_purchase__display_name
+msgid "Display Name"
+msgstr "표시명"
+
+#. module: sm_purchase_from_product
+#: model:ir.model.fields,field_description:sm_purchase_from_product.field_sm_product_purchase__id
+msgid "ID"
+msgstr "ID"
+
+#. module: sm_purchase_from_product
+#: model:ir.model.fields,field_description:sm_purchase_from_product.field_sm_product_purchase__write_uid
+msgid "Last Updated by"
+msgstr "최근 갱신한 사람"
+
+#. module: sm_purchase_from_product
+#: model:ir.model.fields,field_description:sm_purchase_from_product.field_sm_product_purchase__write_date
+msgid "Last Updated on"
+msgstr "최근 갱신 일자"
+
+#. module: sm_purchase_from_product
+#: model_terms:ir.ui.view,arch_db:sm_purchase_from_product.view_product_purchase_form
+msgid ""
+"One RFQ line is created for each selected variant, with quantity one and the"
+" vendor's purchase pricing."
+msgstr "선택한 각 변형에 대해 수량 1과 공급업체의 구매 가격이 포함된 하나의 RFQ 라인이 생성됩니다."
+
+#. module: sm_purchase_from_product
+#. odoo-python
+#: code:addons/sm_purchase_from_product/models/workflow.py:0
+msgid "Open this action from the Product Variants list."
+msgstr "제품 변형 목록에서 이 작업을 엽니다."
+
+#. module: sm_purchase_from_product
+#. odoo-python
+#: code:addons/sm_purchase_from_product/models/workflow.py:0
+msgid "Purchase Orders"
+msgstr "구매 주문"
+
+#. module: sm_purchase_from_product
+#. odoo-python
+#: code:addons/sm_purchase_from_product/models/workflow.py:0
+msgid "Select active product variants that can be purchased."
+msgstr "구매할 수 있는 활성 제품 변형을 선택하세요."
+
+#. module: sm_purchase_from_product
+#. odoo-python
+#: code:addons/sm_purchase_from_product/models/workflow.py:0
+msgid "Select one of your allowed companies."
+msgstr "허용된 회사 중 하나를 선택하세요."
+
+#. module: sm_purchase_from_product
+#: model:ir.model.fields,field_description:sm_purchase_from_product.field_sm_product_purchase__product_ids
+msgid "Selected Variants"
+msgstr "선택된 변형"
+
+#. module: sm_purchase_from_product
+#: model:ir.model.fields,field_description:sm_purchase_from_product.field_sm_product_purchase__partner_id
+msgid "Vendor"
+msgstr "공급업체"
+
+#. module: sm_purchase_from_product
+#. odoo-python
+#: code:addons/sm_purchase_from_product/models/workflow.py:0
+msgid "You need Purchase access to create purchase orders."
+msgstr "구매 주문을 생성하려면 구매 액세스 권한이 필요합니다."
